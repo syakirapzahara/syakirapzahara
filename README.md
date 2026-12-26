@@ -22,12 +22,8 @@ I build fullstack web applications, backend APIs, and mobile apps — mostly aro
 #### GitHub Activity
 
 <p>
-  <img height="165" src="https://streak-stats.demolab.com?user=syakirapzahara&background=00000000&border=4A725040&stroke=4A725030&ring=4A7250&fire=B5662F&currStreakNum=4A7250&sideNums=4A7250&currStreakLabel=4A7250&sideLabels=7D8590&dates=7D8590" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syakirapzahara&layout=compact&langs_count=8&bg_color=00000000&border_color=4A725040&title_color=4A7250&text_color=7D8590" alt="Top Languages" />
-</p>
-
-<p>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=syakirapzahara&bg_color=00000000&color=7D8590&line=4A7250&point=B5662F&area=true&area_color=4A7250&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img height="165" src="https://streak-stats.demolab.com?user=syakirapzahara&timezone=Asia%2FJakarta&background=00000000&border=4A725040&stroke=4A725030&ring=4A7250&fire=B5662F&currStreakNum=4A7250&sideNums=4A7250&currStreakLabel=4A7250&sideLabels=7D8590&dates=7D8590" alt="GitHub Streak" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=syakirapzahara&layout=compact&langs_count=8&bg_color=00000000&border_color=4A725040&title_color=4A7250&text_color=7D8590" alt="Top Languages" />
 </p>
 
 <sub>Open to developer internships · Explore pinned repositories below for source code.</sub>
